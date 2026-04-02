@@ -10,15 +10,14 @@ st.set_page_config(
 # Use your real current data
 data = pd.DataFrame({
     "IP": [
-        "78.104.75.36",
-        "172.64.155.209",
-        "104.18.33.206",
-        "142.251.150.119"
+        "203.0.113.10",
+        "198.51.100.25",
+        "192.0.2.50",
+        "203.0.113.77"
     ],
     "Packets": [6184, 813, 419, 275],
     "Risk": ["High", "High", "Medium", "Low"]
 })
-
 st.title("🛡️ ThreatScope Lite")
 st.caption("Python Network Threat Visibility Dashboard")
 
